@@ -1,10 +1,10 @@
-# IEEE Special Interest Group: Privacy-preserving and Regulation-compliant Blockchain (PPRCB)
+## IEEE Special Interest Group: Privacy-preserving and Regulation-compliant Blockchain (PPRCB)
 
 Chair: Huang Lin, Mercury’s Wing and Faceless Project, Hong Kong SAR, Email: huanglinepfl@gmail.com
 
 Co-chair: Rongxing Lu, IEEE Fellow, University of New Brunswick, Canada, Email: RLU1@unb.ca,
 
-# Scope and Objectives
+## Scope and Objectives
 
 Blockchain technology, which emerged from the ashes of the 2008 financial crisis, aims to transform the finance industry. It decentralizes finance, removes the intermediate, and makes the finance world more transparent to the average joe. However, blockchain technology, first proposed by Satoshi Nakamoto, has an inherent privacy deficit. The original blockchain scheme designed for the Bitcoin network publishes the details of every single transaction on the blockchain. Everyone on earth will be able to check the sender, receiver, and transaction amount of all the transactions published on the Bitcoin network. The lack of privacy has been inherited by different variants of Bitcoin networks, such as Ethereum, Binance Chain, etc. 
  
@@ -30,10 +30,10 @@ In summary, this SIG will focus on the technical challenges and applications to 
 - Multi-party computation for privacy-preserving KYC and AML
 - Taxing for privacy-preserving blockchains
 
-# Founding Members
+## Founding Members
 
 1. Huang Lin
 2. Rongxing Lu
 
-# Webpage: https://github.com/HeisenbergLin22/IEEEDLT_PPRCB/wiki/_new
-# IEEE Technology and Engineering Management Society (TEMS)’s Technical Committee (TC) on Blockchain and Distributed Ledger Technologies (DLT): https://www.ieee-tems.org/tc-blockchain-dlt/
+## Webpage: https://github.com/HeisenbergLin22/IEEEDLT_PPRCB/wiki/_new
+## IEEE Technology and Engineering Management Society (TEMS)’s Technical Committee (TC) on Blockchain and Distributed Ledger Technologies (DLT): https://www.ieee-tems.org/tc-blockchain-dlt/
