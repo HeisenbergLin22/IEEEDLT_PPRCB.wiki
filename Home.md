@@ -36,4 +36,4 @@ In summary, this SIG will focus on the technical challenges and applications to 
 2. Rongxing Lu
 
 # Webpage: https://github.com/HeisenbergLin22/IEEEDLT_PPRCB/wiki/_new
-# IEEE TEMS TC on Blockchain and Distributed Ledger Technologies: https://www.ieee-tems.org/tc-blockchain-dlt/
+# IEEE Technology and Engineering Management Society (TEMS)’s Technical Committee (TC) on Blockchain and Distributed Ledger Technologies (DLT): https://www.ieee-tems.org/tc-blockchain-dlt/
