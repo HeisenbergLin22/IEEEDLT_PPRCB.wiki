@@ -37,6 +37,7 @@ In summary, this SIG will focus on the technical challenges and applications to 
 3. Isaac Agudo, University of Malaga, Spain
 4. Yulin Liu, Bochsler group, Dfinity, Switzerland
 5. Hu Wu, Bochsler group, Dfinity, Switzerland
+6. Geoffroy Couteau, Université de Paris, France. 
 
 ## Webpage: https://github.com/HeisenbergLin22/IEEEDLT_PPRCB/wiki/_new
 ## IEEE Technology and Engineering Management Society (TEMS)’s Technical Committee (TC) on Blockchain and Distributed Ledger Technologies (DLT): https://www.ieee-tems.org/tc-blockchain-dlt/
