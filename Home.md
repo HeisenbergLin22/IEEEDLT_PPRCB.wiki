@@ -39,11 +39,12 @@ In summary, this SIG will focus on the technical challenges and applications to 
 5. Hu Wu, Bochsler group, Dfinity, Switzerland
 6. Geoffroy Couteau, Université de Paris, France
 7. Licheng Wang, Beijing Institute of Technology
-8. Haojin Zhu, Shanghai Jiao Tong University
+8. Haojin Zhu, IEEE Fellow, Shanghai Jiao Tong University
 9. Jun Shao, Zhejiang Gongshang University
 10. Zongyang Zhang, Beihang University
 11. Kui Wang, smartBCH
 12. Zhicong Huang, Alibaba
+13. Chi Zhang, University of Science and Technology of China
 
 ## Webpage: https://github.com/HeisenbergLin22/IEEEDLT_PPRCB/wiki/_new
 ## IEEE Technology and Engineering Management Society (TEMS)’s Technical Committee (TC) on Blockchain and Distributed Ledger Technologies (DLT): https://www.ieee-tems.org/tc-blockchain-dlt/
