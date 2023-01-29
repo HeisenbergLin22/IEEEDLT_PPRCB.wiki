@@ -32,21 +32,21 @@ In summary, this SIG will focus on the technical challenges and applications to 
 
 ## Members
 
-1. Huang Lin, Mercury’s Wing and Faceless Project, Hong Kong SAR
+1. Huang Lin, Mercury’s Wing and Faceless Project, Hong Kong SAR, PRC
 2. Rongxing Lu, IEEE Fellow, University of New Brunswick, Canada
 3. Isaac Agudo, University of Malaga, Spain
 4. Yulin Liu, Bochsler group, Dfinity, Switzerland
 5. Hu Wu, Bochsler group, Dfinity, Switzerland
 6. Geoffroy Couteau, Université de Paris, France
-7. Licheng Wang, Beijing Institute of Technology
-8. Haojin Zhu, IEEE Fellow, Shanghai Jiao Tong University
-9. Jun Shao, Zhejiang Gongshang University
-10. Zongyang Zhang, Beihang University
-11. Kui Wang, smartBCH
-12. Zhicong Huang, Alibaba
-13. Chi Zhang, University of Science and Technology of China
-14. Xiaohui Liang, University of Massachusetts Boston
-15. Jieyi Long, Theta network
+7. Licheng Wang, Beijing Institute of Technology, PRC
+8. Haojin Zhu, IEEE Fellow, Shanghai Jiao Tong University, PRC
+9. Jun Shao, Zhejiang Gongshang University, PRC
+10. Zongyang Zhang, Beihang University, PRC
+11. Kui Wang, smartBCH, Singapore
+12. Zhicong Huang, Alibaba, PRC
+13. Chi Zhang, University of Science and Technology of China, PRC
+14. Xiaohui Liang, University of Massachusetts Boston, USA
+15. Jieyi Long, Theta Network, USA
 
 ## Webpage: https://github.com/HeisenbergLin22/IEEEDLT_PPRCB/wiki/_new
 ## IEEE Technology and Engineering Management Society (TEMS)’s Technical Committee (TC) on Blockchain and Distributed Ledger Technologies (DLT): https://www.ieee-tems.org/tc-blockchain-dlt/
